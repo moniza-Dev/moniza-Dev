@@ -27,9 +27,30 @@ const moniza = {
 ## Tech Stack & Tools
 
 <div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev" alt="Tech Stack Icons" />
-  </a>
+  <img src="https://githubusercontent.com" alt="React" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="Next.js" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="Vue.js" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="Nuxt" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="TypeScript" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="JavaScript" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="Tailwind CSS" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="HTML5" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="CSS3" width="40" height="40" />
+  <br/><br/>
+  <img src="https://githubusercontent.com" alt="Node.js" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="PHP" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="Laravel" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="Java" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="Kotlin" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="Firebase" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="Oracle" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="SQLite" width="40" height="40" />
+  <br/><br/>
+  <img src="https://githubusercontent.com" alt="Git" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="GitHub" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="Docker" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="Figma" width="40" height="40" />
+  <img src="https://githubusercontent.com" alt="VS Code" width="40" height="40" />
 </div>
 
 <br/>
