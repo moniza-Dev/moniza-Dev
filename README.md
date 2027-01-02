@@ -5,24 +5,33 @@
 <br/>
 
 <div align="center">
-  <a href="https://github.com"><b>🌐 Portfolio</b></a> •
-  <a href="https://github.com"><b>💻 Repositories</b></a>
+  <a href="https://github.com">
+    <img src="https://img.shields.io/badge/PORTFOLIO-161B22?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="#top-projects">
+    <img src="https://img.shields.io/badge/PROJECTS-161B22?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="#tech-stack">
+    <img src="https://img.shields.io/badge/TECH_STACK-161B22?style=for-the-badge&logo=react&logoColor=white" />
+  </a>
 </div>
 
-<br/>
+<h2 align="center">Know About Me</h2>
 
-## About Me
+<table>
+  <tr>
+    <td width="35%" align="center">
+      <img src="./banner2.png" alt="Moniza Avatar" width="200" />
+    </td>
+    <td width="65%" valign="middle">
+      <h3>Hey there! I'm Moniza</h3>
+      <p>
+        I'm Moniza, a Frontend & Full-Stack Web Developer passionate about building modern, interactive web applications and giving personality to interfaces.
+      </p>
+    </td>
+  </tr>
+</table>
 
-```javascript
-const moniza = {
-  role: "Frontend & Full-Stack Web Developer",
-  focus: ["Interactive UI/UX", "Modern Web Apps", "Clean Design"],
-  philosophy: "Blending aesthetic inspiration with modern frontend tech to create unique web experiences.",
-  currentlyBuilding: "Portfolio & Full-Stack Projects"
-};
-```
-
-<br/>
 
 ## Tech Stack
 
