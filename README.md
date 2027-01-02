@@ -16,12 +16,10 @@
   </a>
 </div>
 
-<h2 align="center">Know About Me</h2>
-
 <table>
   <tr>
     <td width="35%" align="center">
-      <img src="./banner2.png" alt="Moniza Avatar" width="200" />
+      <img src="./coding-girl.gif" alt="Moniza Avatar" width="220" />
     </td>
     <td width="65%" valign="middle">
       <h3>Hey there! I'm Moniza</h3>
@@ -31,7 +29,6 @@
     </td>
   </tr>
 </table>
-
 
 ## Tech Stack
 
